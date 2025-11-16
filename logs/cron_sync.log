@@ -1,0 +1,57 @@
+[2025-11-07 02:47:07] 🚀 CRON JOB STARTED: Automatic sync via session pooler
+[2025-11-07 02:47:08] 💥 CRITICAL ERROR: SQLSTATE[42703]: Undefined column: 7 ERROR:  column "updated_at" does not exist
+LINE 1: SELECT COUNT(*) as count FROM users WHERE updated_at > $1 OR...
+                                                  ^
+HINT:  Perhaps you meant to reference the column "users.created_at".
+[2025-11-07 02:47:08] 🏁 CRON JOB TERMINATED ABNORMALLY
+[2025-11-07 02:51:32] 🚀 CRON JOB STARTED: Automatic sync via session pooler
+[2025-11-07 02:51:33] 📊 Pre-sync status: 4 pending records
+[2025-11-07 02:55:24] 🚀 CRON JOB STARTED: Automatic sync via session pooler
+[2025-11-07 02:55:24] 📊 Pre-sync status: 5 pending records
+[2025-11-07 03:03:17] 🚀 CRON JOB STARTED: Automatic sync via session pooler
+[2025-11-07 03:03:18] 📊 Pre-sync status: 6 pending records
+[2025-11-07 03:03:22] ✅ SYNC SUCCESS: 6 records synced
+[2025-11-07 03:03:22] 📊 Post-sync status: 0 pending records remaining
+[2025-11-07 03:03:22]    📋 users: 2 synced, 0 errors, 2 remaining
+[2025-11-07 03:03:22]    📋 clients: 1 synced, 0 errors, 1 remaining
+[2025-11-07 03:03:22]    📋 loan_applications: 1 synced, 0 errors, 1 remaining
+[2025-11-07 03:03:22]    📋 loans: 1 synced, 0 errors, 1 remaining
+[2025-11-07 03:03:22]    📋 payments: 1 synced, 0 errors, 1 remaining
+[2025-11-07 03:03:22] 🏁 CRON JOB COMPLETED
+[2025-11-07 03:06:53] 🚀 CRON JOB STARTED: Automatic sync via session pooler
+[2025-11-07 03:06:54] 📊 Pre-sync status: 5 pending records
+[2025-11-07 03:06:56] ❌ SYNC COMPLETED WITH ISSUES: Sync completed. Success: 0, Failed: 5
+[2025-11-07 03:06:56] 🏁 CRON JOB COMPLETED
+[2025-11-07 03:09:25] 🚀 CRON JOB STARTED: Automatic sync via session pooler
+[2025-11-07 03:09:26] 📊 Pre-sync status: 5 pending records
+[2025-11-07 03:09:29] ✅ SYNC SUCCESS: 5 records synced
+[2025-11-07 03:09:29] 📊 Post-sync status: 5 pending records remaining
+[2025-11-07 03:09:29]    📋 users: 0 synced, 0 errors, 0 remaining
+[2025-11-07 03:09:29]    📋 clients: 0 synced, 0 errors, 0 remaining
+[2025-11-07 03:09:29]    📋 loan_applications: 0 synced, 0 errors, 0 remaining
+[2025-11-07 03:09:29]    📋 loans: 0 synced, 0 errors, 0 remaining
+[2025-11-07 03:09:29]    📋 payments: 0 synced, 0 errors, 0 remaining
+[2025-11-07 03:09:29]    📋 payment_schedule: 5 synced, 0 errors, 5 remaining
+[2025-11-07 03:09:29] 🏁 CRON JOB COMPLETED
+[2025-11-07 03:23:44] 🚀 CRON JOB STARTED: Automatic sync via session pooler
+[2025-11-07 03:23:45] 📊 Pre-sync status: 6 pending records
+[2025-11-07 03:23:47] ✅ SYNC SUCCESS: 6 records synced
+[2025-11-07 03:23:47] 📊 Post-sync status: 5 pending records remaining
+[2025-11-07 03:23:47]    📋 users: 0 synced, 0 errors, 0 remaining
+[2025-11-07 03:23:47]    📋 clients: 0 synced, 0 errors, 0 remaining
+[2025-11-07 03:23:47]    📋 loan_applications: 0 synced, 0 errors, 0 remaining
+[2025-11-07 03:23:47]    📋 loans: 0 synced, 0 errors, 0 remaining
+[2025-11-07 03:23:47]    📋 payments: 1 synced, 0 errors, 1 remaining
+[2025-11-07 03:23:47]    📋 payment_schedule: 5 synced, 0 errors, 5 remaining
+[2025-11-07 03:23:47] 🏁 CRON JOB COMPLETED
+[2025-11-07 03:45:14] 🚀 CRON JOB STARTED: Automatic sync via session pooler
+[2025-11-07 03:45:14] 📊 Pre-sync status: 7 pending records
+[2025-11-07 03:45:16] ✅ SYNC SUCCESS: 7 records synced
+[2025-11-07 03:45:16] 📊 Post-sync status: 5 pending records remaining
+[2025-11-07 03:45:16]    📋 users: 1 synced, 0 errors, 1 remaining
+[2025-11-07 03:45:16]    📋 clients: 1 synced, 0 errors, 1 remaining
+[2025-11-07 03:45:16]    📋 loan_applications: 0 synced, 0 errors, 0 remaining
+[2025-11-07 03:45:16]    📋 loans: 0 synced, 0 errors, 0 remaining
+[2025-11-07 03:45:16]    📋 payments: 0 synced, 0 errors, 0 remaining
+[2025-11-07 03:45:16]    📋 payment_schedule: 5 synced, 0 errors, 5 remaining
+[2025-11-07 03:45:16] 🏁 CRON JOB COMPLETED

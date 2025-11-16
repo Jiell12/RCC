@@ -1,0 +1,9 @@
+[2025-11-15 11:19:00] === FIXED PENALTY APPLICATION JOB ===
+[2025-11-15 11:19:00] Started at: 2025-11-15 11:19:00
+[2025-11-15 11:19:00] 🔍 Found 0 payments eligible for penalties
+[2025-11-15 11:19:01] ❌ FAILED: SQLSTATE[42703]: Undefined column: 7 ERROR:  column pn.schedule_id does not exist
+LINE 25:             AND pn.schedule_id = ps.schedule_id
+                         ^
+HINT:  Perhaps you meant to reference the column "ps.schedule_id".
+[2025-11-15 11:19:01] Error trace: #0 C:\xampp\htdocs\RCCv3 _supabase\admin\cron\daily_check_penalty.php(177): PDOStatement->execute()
+#1 {main}

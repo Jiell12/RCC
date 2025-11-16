@@ -1,0 +1,16 @@
+[2025-11-16 05:50:30] === Daily Payment Accumulation Job ===
+[2025-11-16 05:50:30] Started at: 2025-11-16 05:50:30
+[2025-11-16 05:50:30] 🟡 TEST MODE: Running at 12:23 PM
+[2025-11-16 05:50:30] 🎯 Found 14 missed payments across 1 loans
+[2025-11-16 05:50:31] Processing 1 active daily loans
+[2025-11-16 05:50:31] Loan #2: Found 14 missed payment(s), total: ₱17,500.00
+[2025-11-16 05:50:32]   → Accumulated to payment on 2025-11-16
+[2025-11-16 05:50:32]   → New amount: ₱18,750.00
+[2025-11-16 05:50:39]   → Marked 14 payment(s) as overdue
+[2025-11-16 05:50:39] 
+[2025-11-16 05:50:40] === 🎉 TEST JOB COMPLETED SUCCESSFULLY ===
+[2025-11-16 05:50:40] Active loans checked: 1
+[2025-11-16 05:50:40] Loans with missed payments: 1
+[2025-11-16 05:50:40] Total amount accumulated: ₱17,500.00
+[2025-11-16 05:50:40] Completed at: 2025-11-16 05:50:40
+[2025-11-16 05:50:40] 🟡 TEST NOTE: Duplicate check is disabled for testing

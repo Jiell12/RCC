@@ -1,0 +1,97 @@
+[2025-11-16 02:47:29] === FIXED PENALTY APPLICATION JOB ===
+[2025-11-16 02:47:29] Started at: 2025-11-16 02:47:29
+[2025-11-16 02:47:29] 🔍 Found 0 payments eligible for penalties
+[2025-11-16 02:47:30] ❌ FAILED: SQLSTATE[42703]: Undefined column: 7 ERROR:  column pn.schedule_id does not exist
+LINE 25:             AND pn.schedule_id = ps.schedule_id
+                         ^
+HINT:  Perhaps you meant to reference the column "ps.schedule_id".
+[2025-11-16 02:47:30] Error trace: #0 C:\xampp\htdocs\RCCv3 _supabase\admin\cron\daily_check_penalty.php(177): PDOStatement->execute()
+#1 {main}
+[2025-11-16 02:56:25] [INFO] =================================================================
+[2025-11-16 02:56:25] [INFO] PENALTY APPLICATION JOB STARTED
+[2025-11-16 02:56:25] [INFO] =================================================================
+[2025-11-16 02:56:25] [INFO] Execution Date: 2025-11-16 02:56:25
+[2025-11-16 02:56:26] [INFO] Step 1: Identifying overdue payments past grace period...
+[2025-11-16 02:56:27] [INFO] Found 0 payments eligible for penalties
+[2025-11-16 02:56:27] [INFO] No penalties to apply. Job completed successfully.
+[2025-11-16 05:43:54] [INFO] =================================================================
+[2025-11-16 05:43:54] [INFO] PENALTY APPLICATION JOB STARTED
+[2025-11-16 05:43:54] [INFO] =================================================================
+[2025-11-16 05:43:54] [INFO] Execution Date: 2025-11-16 05:43:54
+[2025-11-16 05:43:56] [INFO] Step 1: Identifying overdue payments past grace period...
+[2025-11-16 05:43:57] [INFO] Found 1 payments eligible for penalties
+[2025-11-16 05:43:57] [INFO] Step 2: Applying penalties...
+[2025-11-16 05:43:57] [INFO] -----------------------------------------------------------------
+[2025-11-16 05:43:57] [DEBUG] Processing Loan #1, Schedule #7
+[2025-11-16 05:43:57] [DEBUG]   Client: Edna Patulay (ID: 2)
+[2025-11-16 05:43:57] [DEBUG]   Due Date: 2025-11-01
+[2025-11-16 05:43:57] [DEBUG]   Days Overdue: 15 days
+[2025-11-16 05:43:57] [DEBUG]   Outstanding: ₱1,250.00
+[2025-11-16 05:43:57] [DEBUG]   Penalty Rate: 20%
+[2025-11-16 05:43:57] [DEBUG]   Penalty Amount: ₱250
+[2025-11-16 05:43:57] [DEBUG]   ✓ Updated payment schedule
+[2025-11-16 05:43:57] [DEBUG]   ✓ Updated loan totals
+[2025-11-16 05:43:58] [DEBUG]   ✓ Logged penalty
+[2025-11-16 05:43:58] [DEBUG]   ✓ Created client notification
+[2025-11-16 05:43:58] [INFO] ✓ Penalty Applied: Loan #1 - ₱250 (15 days overdue)
+[2025-11-16 05:43:58] [INFO] -----------------------------------------------------------------
+[2025-11-16 05:43:58] [INFO] Penalties Applied: 1 payments
+[2025-11-16 05:43:58] [INFO] Total Penalty Amount: ₱250
+[2025-11-16 05:43:58] [INFO] Step 3: Checking for payments approaching penalty deadline...
+[2025-11-16 05:43:59] [ERROR] =================================================================
+[2025-11-16 05:43:59] [ERROR] PENALTY APPLICATION JOB FAILED
+[2025-11-16 05:43:59] [ERROR] =================================================================
+[2025-11-16 05:43:59] [ERROR] Error: SQLSTATE[42P10]: Invalid column reference: 7 ERROR:  for SELECT DISTINCT, ORDER BY expressions must appear in select list
+LINE 32:         ORDER BY l.loan_id ASC
+                          ^
+[2025-11-16 05:43:59] [ERROR] File: C:\xampp\htdocs\RCCv3 _supabase\admin\cron\daily_check_penalty.php
+[2025-11-16 05:43:59] [ERROR] Line: 303
+[2025-11-16 05:43:59] [ERROR] Trace: #0 C:\xampp\htdocs\RCCv3 _supabase\admin\cron\daily_check_penalty.php(303): PDOStatement->execute()
+#1 {main}
+[2025-11-16 05:49:12] [INFO] =================================================================
+[2025-11-16 05:49:12] [INFO] PENALTY APPLICATION JOB STARTED
+[2025-11-16 05:49:12] [INFO] =================================================================
+[2025-11-16 05:49:12] [INFO] Execution Date: 2025-11-16 05:49:12
+[2025-11-16 05:49:14] [INFO] Step 1: Identifying overdue payments past grace period...
+[2025-11-16 05:49:14] [INFO] Found 0 payments eligible for penalties
+[2025-11-16 05:49:14] [INFO] No penalties to apply. Job completed successfully.
+[2025-11-16 05:50:45] [INFO] =================================================================
+[2025-11-16 05:50:45] [INFO] PENALTY APPLICATION JOB STARTED
+[2025-11-16 05:50:45] [INFO] =================================================================
+[2025-11-16 05:50:45] [INFO] Execution Date: 2025-11-16 05:50:45
+[2025-11-16 05:50:46] [INFO] Step 1: Identifying overdue payments past grace period...
+[2025-11-16 05:50:47] [INFO] Found 1 payments eligible for penalties
+[2025-11-16 05:50:47] [INFO] Step 2: Applying penalties...
+[2025-11-16 05:50:47] [INFO] -----------------------------------------------------------------
+[2025-11-16 05:50:47] [DEBUG] Processing Loan #2, Schedule #21
+[2025-11-16 05:50:47] [DEBUG]   Client: James Bermudez (ID: 4)
+[2025-11-16 05:50:47] [DEBUG]   Due Date: 2025-11-01
+[2025-11-16 05:50:47] [DEBUG]   Days Overdue: 15 days
+[2025-11-16 05:50:47] [DEBUG]   Outstanding: ₱1,250.00
+[2025-11-16 05:50:47] [DEBUG]   Penalty Rate: 20%
+[2025-11-16 05:50:47] [DEBUG]   Penalty Amount: ₱250
+[2025-11-16 05:50:47] [DEBUG]   ✓ Updated payment schedule
+[2025-11-16 05:50:48] [DEBUG]   ✓ Updated loan totals
+[2025-11-16 05:50:48] [DEBUG]   ✓ Logged penalty
+[2025-11-16 05:50:49] [DEBUG]   ✓ Created client notification
+[2025-11-16 05:50:49] [INFO] ✓ Penalty Applied: Loan #2 - ₱250 (15 days overdue)
+[2025-11-16 05:50:49] [INFO] -----------------------------------------------------------------
+[2025-11-16 05:50:49] [INFO] Penalties Applied: 1 payments
+[2025-11-16 05:50:49] [INFO] Total Penalty Amount: ₱250
+[2025-11-16 05:50:49] [INFO] Step 3: Checking for payments approaching penalty deadline...
+[2025-11-16 05:50:49] [INFO] Found 1 payments requiring warning notices
+[2025-11-16 05:50:50] [INFO] ⚠️  Warning Sent: Loan #2 to James Bermudez
+[2025-11-16 05:50:50] [INFO] Step 4: Updating credit scores for affected clients...
+[2025-11-16 05:50:51] [INFO] Updated credit scores for 1 clients
+[2025-11-16 05:50:51] [INFO] =================================================================
+[2025-11-16 05:50:51] [INFO] PENALTY APPLICATION JOB COMPLETED SUCCESSFULLY
+[2025-11-16 05:50:51] [INFO] =================================================================
+[2025-11-16 05:50:51] [INFO] Summary:
+[2025-11-16 05:50:51] [INFO]   - Payments Penalized: 1
+[2025-11-16 05:50:51] [INFO]   - Total Penalties: ₱250
+[2025-11-16 05:50:51] [INFO]   - Loans Affected: 1
+[2025-11-16 05:50:51] [INFO]   - Clients Affected: 1
+[2025-11-16 05:50:51] [INFO]   - Warning Notices Sent: 1
+[2025-11-16 05:50:51] [INFO]   - Credit Scores Updated: 1
+[2025-11-16 05:50:51] [INFO] Completed at: 2025-11-16 05:50:51
+[2025-11-16 05:50:51] [INFO] =================================================================

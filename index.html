@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RCC - Welcome</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        
+        body {
+            background: #ffffff;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+        }
+        
+        /* Splash Screen */
+        #splash-screen {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: #ffffff;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            z-index: 9999;
+            transition: opacity 0.5s ease-out;
+        }
+        
+        #splash-screen.fade-out {
+            opacity: 0;
+            pointer-events: none;
+        }
+        
+        /* Loader Animation */
+        .loader {
+            width: 60px;
+            height: 60px;
+            border: 3px solid #f3f3f3;
+            border-top: 3px solid #000000;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+        
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        /* Welcome Container */
+        .welcome-container {
+            opacity: 0;
+            animation: fadeIn 1s ease-out forwards;
+            animation-delay: 0.3s;
+        }
+        
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        /* Button Styles */
+        .btn-primary {
+            background: #000000;
+            color: #ffffff;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .btn-primary:hover {
+            background: #1a1a1a;
+            transform: scale(1.05);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+        
+        /* Background Elements */
+        .bg-element {
+            position: absolute;
+            opacity: 0.03;
+            pointer-events: none;
+        }
+        
+        .circle-1 {
+            top: 10%;
+            right: -5%;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, #000000 0%, transparent 70%);
+            border-radius: 50%;
+            animation: float-slow 20s ease-in-out infinite;
+        }
+        
+        .circle-2 {
+            bottom: 10%;
+            left: -5%;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, #000000 0%, transparent 70%);
+            border-radius: 50%;
+            animation: float-slow 25s ease-in-out infinite reverse;
+        }
+        
+        @keyframes float-slow {
+            0%, 100% {
+                transform: translate(0, 0) scale(1);
+            }
+            50% {
+                transform: translate(30px, -30px) scale(1.1);
+            }
+        }
+        
+        /* Logo Styles */
+        .logo-container {
+            width: 350px;
+            height: 350px;
+            margin: 0 auto -20px auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: transparent;
+            transition: all 0.3s ease;
+        }
+        
+        .logo-container:hover {
+            transform: scale(1.05);
+        }
+        
+        .logo-img {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+            filter: none;
+        }
+        
+        /* Logo Text */
+        .logo-text {
+            font-size: 6rem;
+            font-weight: 700;
+            letter-spacing: -0.05em;
+            line-height: 1;
+        }
+        
+        @media (max-width: 768px) {
+            .logo-text {
+                font-size: 4rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Splash Screen -->
+    <div id="splash-screen">
+        <div class="loader"></div>
+        <p class="mt-6 text-lg font-medium text-gray-700">Loading RCC...</p>
+    </div>
+
+    <!-- Background Elements -->
+    <div class="bg-element circle-1"></div>
+    <div class="bg-element circle-2"></div>
+
+    <!-- Welcome Screen -->
+    <div class="welcome-container min-h-screen flex items-center justify-center px-6">
+        <div class="max-w-2xl w-full text-center">
+            <!-- Logo Section -->
+            <div class="mb-12">
+                <!-- Your logo added here -->
+                <div class="logo-container">
+                    <img src="logo.png" alt="RCC Logo" class="logo-img">
+                </div>
+                
+                <h1 class="logo-text text-black mb-4">RCC</h1>
+                <p class="text-2xl text-gray-600 font-light">Rosario Community Credit</p>
+            </div>
+            
+            <!-- Welcome Message -->
+            <div class="mb-12">
+                <h2 class="text-3xl md:text-4xl font-semibold text-black mb-4">
+                    Welcome
+                </h2>
+                <p class="text-lg text-gray-600 leading-relaxed">
+                    Access your admin dashboard to manage loans, clients, and financial operations.
+                </p>
+            </div>
+            
+            <!-- Action Button -->
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                <a href="login.php" class="btn-primary px-12 py-5 rounded-full text-lg font-medium w-full sm:w-auto text-center inline-block">
+                    Go to Admin Login
+                </a>
+            </div>
+            
+            <!-- Footer Info -->
+            <div class="mt-16 pt-8 border-t border-gray-200">
+                <p class="text-sm text-gray-500">
+                    Rosario, Batangas, Philippines
+                </p>
+                <p class="text-xs text-gray-400 mt-2">
+                    © 2025 RCC. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Splash Screen - Hide after page loads
+        window.addEventListener('load', function() {
+            setTimeout(function() {
+                const splashScreen = document.getElementById('splash-screen');
+                splashScreen.classList.add('fade-out');
+                
+                // Remove splash screen from DOM after fade out
+                setTimeout(function() {
+                    splashScreen.style.display = 'none';
+                }, 500);
+            }, 1500); // Show splash for 1.5 seconds
+        });
+    </script>
+
+</body>
+</html>
